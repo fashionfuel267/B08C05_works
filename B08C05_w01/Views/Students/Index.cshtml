@@ -1,0 +1,28 @@
+﻿@model IEnumerable<B08C05_w01.Models.Student>
+@{
+    ViewData["Title"] = "Student";
+}
+<a asp-action="Create" asp-controller="Students" >Add</a>
+<table class="table table-bordered">
+    <tr>
+        <td>Name</td>
+        <td>Email</td>
+        <td>Student ID</td>
+        <td>
+            .....
+        </td>
+    </tr>
+    @foreach(var item in Model)
+    {
+        <tr>
+            @* <td>@item.ID</td> *@
+            <td>@item.Name</td>
+            <td>@item.Email</td>
+            <td>@item.StdID</td>
+            <td>
+                <a asp-action="Edit" asp-controller="Students" asp-route-id="@item.ID">Edit</a>
+                <a asp-action="Delete" asp-controller="Students" asp-route-id="@item.ID">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

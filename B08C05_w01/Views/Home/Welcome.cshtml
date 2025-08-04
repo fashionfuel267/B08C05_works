@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Welcome Page";
+}
+<p>@ViewBag.msg</p>
+<p>  @TempData["tmsg"] </p>
+<form asp-action="Welcome" asp-controller="Home">
+        <input type="text" name="msg" />
+        <button type="submit" >Submit</button>
+</form>
